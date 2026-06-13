@@ -66,6 +66,9 @@ class Student_Management_System:
         if not found:
             print('---Student not found---\n')
     def highest_marks_student(self):
+        if not self.students:
+            print('No Student Found!\n')
+            return
         topper=self.students[0]
         for s in self.students:
             if s.marks>topper.marks:
