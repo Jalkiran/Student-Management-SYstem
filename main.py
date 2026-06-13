@@ -1,4 +1,3 @@
-from student import Student
-s1=Student(1,'Jelly',18,90)
-print(s1.name)
-print(s1.marks)
+from management import Student_Management_System
+sms=Student_Management_System()
+sms.add_student()
