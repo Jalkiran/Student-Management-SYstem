@@ -1,12 +1,22 @@
 from student import Student
 class Student_Management_System:
     def __init__(self):
-        self.student=[]
+        self.students=[]
     def add_student(self):
-        student_id=int(input('s_id:'))
+        student_id=int(input('S_id:'))
         name=input('Name:')
         age=int(input('Age:'))
         marks=int(input('Marks:'))
         s=Student(student_id,name,age,marks)
-        self.student.append(s)
+        self.students.append(s)
+    def view_students(self):
+        if not self.students:
+            print('No Student Found')
+            return
+        for s in self.students:
+            print('---Student Details---')
+            print(f'S_id:{s.student_id}')
+            print(f'Name:{s.name}')
+            print(f'Age:{s.age}')
+            print(f'Marks:{s.marks}')
 
