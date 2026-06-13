@@ -54,5 +54,15 @@ class Student_Management_System:
                 break
         if not found:
             print('Student Not Found!\n')
-
+    def delete_student(self):
+        student_id=int(input('S_id:'))
+        found=False
+        for s in self.students:
+            if student_id==s.student_id:
+                found=True
+                self.students.remove(s)
+                print('---Student Deleted Successfully!---\n')
+                break
+        if not found:
+            print('---Student not found---\n')
 
