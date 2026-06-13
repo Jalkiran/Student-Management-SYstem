@@ -9,14 +9,32 @@ class Student_Management_System:
         marks=int(input('Marks:'))
         s=Student(student_id,name,age,marks)
         self.students.append(s)
+        print('Student added!\n')
+
     def view_students(self):
         if not self.students:
-            print('No Student Found')
+            print('No Student Found\n')
             return
         for s in self.students:
             print('---Student Details---')
             print(f'S_id:{s.student_id}')
             print(f'Name:{s.name}')
             print(f'Age:{s.age}')
-            print(f'Marks:{s.marks}')
+            print(f'Marks:{s.marks}\n')
+
+    def search_student(self):
+        student_id=int(input('S_id:'))
+        found=False
+        for s in self.students:
+            if student_id==s.student_id:
+                found=True
+                print('Student found!')
+                print(f'S_id:{s.student_id}')
+                print(f'Name:{s.name}')
+                print(f'Age:{s.age}')
+                print(f'Marks:{s.marks}\n')
+                break  
+        if not found:
+            print('Student Not Found!')
+
 

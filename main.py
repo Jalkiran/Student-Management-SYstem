@@ -2,3 +2,4 @@ from management import Student_Management_System
 sms=Student_Management_System()
 sms.add_student()
 sms.view_students()
+sms.search_student()
