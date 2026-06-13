@@ -65,4 +65,13 @@ class Student_Management_System:
                 break
         if not found:
             print('---Student not found---\n')
-
+    def highest_marks_student(self):
+        topper=self.students[0]
+        for s in self.students:
+            if s.marks>topper.marks:
+                topper=s
+        print('---Topper---')
+        print(f'S_id:{topper.student_id}')
+        print(f'Name:{topper.name}')
+        print(f'Age:{topper.age}')
+        print(f'Marks:{topper.marks}\n')
