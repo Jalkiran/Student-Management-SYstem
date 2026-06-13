@@ -28,13 +28,31 @@ class Student_Management_System:
         for s in self.students:
             if student_id==s.student_id:
                 found=True
-                print('Student found!')
+                print('---Student found!---\n')
                 print(f'S_id:{s.student_id}')
                 print(f'Name:{s.name}')
                 print(f'Age:{s.age}')
                 print(f'Marks:{s.marks}\n')
                 break  
         if not found:
-            print('Student Not Found!')
+            print('---Student Not Found!---\n')
+    
+    def update_marks(self):
+        student_id=int(input('S_id:'))
+        found=False
+        for s in self.students:
+            if student_id==s.student_id:
+                found=True
+                print('---Student found!---\n')
+                updated_marks=int(input('Enter new marks:'))
+                s.marks=updated_marks
+                print('\n---Updated Student---')
+                print(f'S_id:{s.student_id}')
+                print(f'Name:{s.name}')
+                print(f'Age:{s.age}')
+                print(f'Marks:{s.marks}\n')
+                break
+        if not found:
+            print('Student Not Found!\n')
 
 
